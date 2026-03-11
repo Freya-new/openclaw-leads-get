@@ -1,0 +1,24 @@
+# 环境变量（包含敏感凭证）
+.env
+*.env.local
+
+# 依赖
+node_modules/
+
+# 临时文件
+/tmp/
+*.tmp
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 数据文件
+data/
+*.json.bak

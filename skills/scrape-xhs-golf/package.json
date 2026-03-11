@@ -1,0 +1,15 @@
+{
+  "name": "scrape-xhs-golf",
+  "version": "1.0.0",
+  "description": "小红书高尔夫线索采集与AI评估",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["xiaohongshu", "golf", "lead-generation", "ai"],
+  "author": "Freya",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,54 @@
+{
+  "name": "scrape-xhs-golf",
+  "version": "3.0.0",
+  "description": "小红书高尔夫线索采集（随机行为模拟）",
+  
+  "settings": {
+    "minPosts": 10,
+    "maxUsersPerKeyword": 3,
+    
+    "antiDetect": {
+      "minDelay": 2000,
+      "maxDelay": 5000,
+      "tapVariation": 50,
+      "scrollVariation": 300,
+      
+      "minBreakAfter": 2,
+      "maxBreakAfter": 6,
+      "minBreakTime": 8000,
+      "maxBreakTime": 25000,
+      
+      "randomBehaviorChance": 0.3,
+      
+      "randomBehaviors": [
+        "browse_discover",
+        "browse_following", 
+        "search_random",
+        "view_random_post",
+        "scroll_home"
+      ],
+      
+      "randomKeywords": [
+        "美食", "旅行", "健身", "穿搭", "护肤",
+        "摄影", "咖啡", "宠物", "家居", "读书"
+      ]
+    },
+    
+    "keywords": {
+      "coach": ["高尔夫教练", "高尔夫教学"],
+      "venue": ["室内高尔夫", "高尔夫球馆"]
+    }
+  },
+  
+  "limits": {
+    "maxUsersPerSession": 10,
+    "maxSessionsPerDay": 3,
+    "minIntervalMs": 3600000,
+    "recommendedTimes": ["09:00-11:00", "14:00-16:00", "19:00-21:00"]
+  },
+  
+  "env": {
+    "FEISHU_BITABLE_TOKEN": "EuwzbH5T8aoXN7sPNopc8NxRnYf",
+    "FEISHU_TABLE_ID": "tbl6kJpxDWRSEdr9"
+  }
+}
